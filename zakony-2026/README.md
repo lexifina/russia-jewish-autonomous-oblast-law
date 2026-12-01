@@ -1,6 +1,6 @@
 # Jewish Autonomous Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 27 versions, from 2026-01-12 (latest in force: 2026-11-25) · <http://publication.pravo.gov.ru/documents/block/region79>
+Законы 2026 · 28 versions, from 2026-01-12 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region79>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -15,6 +15,8 @@
 | Закон № 17-ОЗ | [17-oz.md](17-oz.md) | 1 | 2026-11-25 |
 | Закон № 18-ОЗ | [18-oz.md](18-oz.md) | 1 | 2026-11-25 |
 | Закон № 2-ОЗ | [2-oz.md](2-oz.md) | 1 | 2026-11-06 |
+| Закон № 20-ОЗ | [20-oz.md](20-oz.md) | 1 | 2026-11-30 |
+| Закон № 26-ОЗ | [26-oz.md](26-oz.md) | 1 | 2026-11-30 |
 | Закон № 3-ОЗ | [3-oz.md](3-oz.md) | 1 | 2026-11-06 |
 | Закон № 4-ОЗ | [4-oz.md](4-oz.md) | 1 | 2026-11-06 |
 | Закон № 5-ОЗ | [5-oz.md](5-oz.md) | 1 | 2026-11-06 |
