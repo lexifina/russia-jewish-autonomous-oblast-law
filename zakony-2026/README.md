@@ -1,6 +1,6 @@
 # Jewish Autonomous Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 29 versions, from 2026-01-12 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region79>
+Законы 2026 · 30 versions, from 2026-01-12 (latest in force: 2026-12-05) · <http://publication.pravo.gov.ru/documents/block/region79>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -17,7 +17,15 @@
 | Закон № 19-ОЗ | [19-oz.md](19-oz.md) | 1 | 2026-12-03 |
 | Закон № 2-ОЗ | [2-oz.md](2-oz.md) | 1 | 2026-11-06 |
 | Закон № 20-ОЗ | [20-oz.md](20-oz.md) | 1 | 2026-11-30 |
+| Закон № 21-ОЗ | [21-oz.md](21-oz.md) | 1 | 2026-12-05 |
+| Закон № 22-ОЗ | [22-oz.md](22-oz.md) | 1 | 2026-12-05 |
+| Закон № 23-ОЗ | [23-oz.md](23-oz.md) | 1 | 2026-12-05 |
+| Закон № 24-ОЗ | [24-oz.md](24-oz.md) | 1 | 2026-12-05 |
+| Закон № 25-ОЗ | [25-oz.md](25-oz.md) | 1 | 2026-12-05 |
 | Закон № 26-ОЗ | [26-oz.md](26-oz.md) | 1 | 2026-11-30 |
+| Закон № 27-ОЗ | [27-oz.md](27-oz.md) | 1 | 2026-12-05 |
+| Закон № 28-ОЗ | [28-oz.md](28-oz.md) | 1 | 2026-12-05 |
+| Закон № 29-ОЗ | [29-oz.md](29-oz.md) | 1 | 2026-12-05 |
 | Закон № 3-ОЗ | [3-oz.md](3-oz.md) | 1 | 2026-11-06 |
 | Закон № 4-ОЗ | [4-oz.md](4-oz.md) | 1 | 2026-11-06 |
 | Закон № 5-ОЗ | [5-oz.md](5-oz.md) | 1 | 2026-11-06 |
