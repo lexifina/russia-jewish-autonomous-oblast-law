@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Jewish Autonomous Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 05:36 UTC, Jewish Autonomous Oblast: Official Internet Portal of Legal Information (region79): 12 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-06 05:35 UTC, Jewish Autonomous Oblast: Official Internet Portal of Legal Information (region79): 12 addresses read; 8 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Jewish Autonomous Oblast: Official Internet Portal of Legal Information (region79)](http://publication.pravo.gov.ru/documents/block/region79) | `zakony-<year>/` | daily | 2026-12-05 05:36 UTC | no change | watched |
+| [Jewish Autonomous Oblast: Official Internet Portal of Legal Information (region79)](http://publication.pravo.gov.ru/documents/block/region79) | `zakony-<year>/` | daily | 2026-12-06 05:35 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 05:34](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261206t053418z) | pravo-jewish-autonomous-oblast | 12 | 8 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-jewish-autonomous-oblast-law/compare/1d918576aac8...7f931feed12e) |
 | [2026-12-05 05:36](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261205t053612z) | pravo-jewish-autonomous-oblast | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-04 05:24](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261204t052401z) | pravo-jewish-autonomous-oblast | 12 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-jewish-autonomous-oblast-law/compare/5d5f8a0a4b17...ceb5c8783a2a) |
 | [2026-12-03 05:24](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261203t052446z) | pravo-jewish-autonomous-oblast | 12 | 0 | 0 | 0 | 0 (0) | no change | — |
