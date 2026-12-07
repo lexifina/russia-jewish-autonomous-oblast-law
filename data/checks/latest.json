@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:20:24Z",
+ "generated": "2026-12-07T06:16:56Z",
  "latest": {
   "pravo-jewish-autonomous-oblast|russia/jewish-autonomous-oblast/acts": {
    "attempt": 1,
@@ -13,38 +13,25 @@
    },
    "census": {
     "checked": 1751,
-    "current": 1743,
+    "current": 1751,
     "gone": 0,
-    "held": 1743,
-    "newest_in_repo": "2026-12-03",
-    "pending": 8,
-    "repo": 1743,
+    "held": 1751,
+    "newest_in_repo": "2026-12-05",
+    "pending": 0,
+    "repo": 1751,
     "source_in_scope": 1751
    },
-   "check_id": "ru-pravo-jewish-autonomous-oblast-20261206T053418Z",
-   "commits": {
-    "count": 2,
-    "from": "1d918576aac8df00143b137cb97e9776152785ec",
-    "to": "7f931feed12eb3eb8ac319e0e0c3d980df5cf1a4"
-   },
+   "check_id": "ru-pravo-jewish-autonomous-oblast-20261207T053150Z",
+   "commits": null,
    "corpus": "russia/jewish-autonomous-oblast/acts",
    "error": null,
-   "finished": "2026-12-06T05:35:19Z",
+   "finished": "2026-12-07T05:32:34Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region79: 1751 law-type documents listed (every page read); 1743 held here; 8 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "changed",
+   "note": "publication.pravo.gov.ru, block region79: 1751 law-type documents listed (every page read); 1751 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "no-change",
    "published": {
-    "added": [
-     "7900202612050009",
-     "7900202612050011",
-     "7900202612050012",
-     "7900202612050013",
-     "7900202612050014",
-     "7900202612050015",
-     "7900202612050016",
-     "7900202612050017"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
@@ -52,35 +39,16 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [
-     "7900202612050009",
-     "7900202612050011",
-     "7900202612050012",
-     "7900202612050013",
-     "7900202612050014",
-     "7900202612050015",
-     "7900202612050016",
-     "7900202612050017"
-    ],
+    "added": [],
     "changed": [],
     "removed": []
    },
    "snapshot": "1751 law-type documents in block region79; newest published 2026-12-05",
    "source": "pravo-jewish-autonomous-oblast",
-   "started": "2026-12-06T05:34:18Z",
+   "started": "2026-12-07T05:31:50Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "zakony-2026"
-     ],
-     "new_acts": []
-    },
-    "parts": [
-     "95-watch-20261206-001.json"
-    ]
+    "parts": []
    },
    "verify": {
     "cycle_days": 1,
