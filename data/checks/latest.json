@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:09:12Z",
+ "generated": "2026-12-10T01:04:58Z",
  "latest": {
   "pravo-jewish-autonomous-oblast|russia/jewish-autonomous-oblast/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1751,
     "source_in_scope": 1751
    },
-   "check_id": "ru-pravo-jewish-autonomous-oblast-20261209T152119Z",
+   "check_id": "ru-pravo-jewish-autonomous-oblast-20261210T001325Z",
    "commits": null,
    "corpus": "russia/jewish-autonomous-oblast/acts",
    "error": null,
-   "finished": "2026-12-09T15:22:02Z",
+   "finished": "2026-12-10T00:14:10Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region79: 1751 law-type documents listed (every page read); 1751 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1751 law-type documents in block region79; newest published 2026-12-05",
    "source": "pravo-jewish-autonomous-oblast",
-   "started": "2026-12-09T15:21:19Z",
+   "started": "2026-12-10T00:13:25Z",
    "unexplained": 0,
    "update": {
     "parts": []
