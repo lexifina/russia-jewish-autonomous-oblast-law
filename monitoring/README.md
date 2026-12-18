@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Jewish Autonomous Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-17 15:04 UTC, Jewish Autonomous Oblast: Official Internet Portal of Legal Information (region79): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-18 12:04 UTC, Jewish Autonomous Oblast: Official Internet Portal of Legal Information (region79): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 12:04](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261218t120443z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 11:04](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261218t110453z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 09:04](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261218t090435z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 08:04](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261218t080432z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 05:10](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261218t051039z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 15:04](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261217t150441z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 14:05](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261217t140553z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 13:04](checks/2026-12.md#ru-pravo-jewish-autonomous-oblast-20261217t130452z) | pravo-jewish-autonomous-oblast | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
