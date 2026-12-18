@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T15:08:39Z",
+ "generated": "2026-12-18T23:42:05Z",
  "latest": {
   "pravo-jewish-autonomous-oblast|russia/jewish-autonomous-oblast/acts": {
-   "attempt": 8,
+   "attempt": 5,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-jewish-autonomous-oblast-20261217T150441Z",
+   "check_id": "ru-pravo-jewish-autonomous-oblast-20261218T120443Z",
    "commits": null,
    "corpus": "russia/jewish-autonomous-oblast/acts",
    "error": "RuntimeError: russia-jewish-autonomous-oblast-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-17T15:04:44Z",
+   "finished": "2026-12-18T12:04:45Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-jewish-autonomous-oblast",
-   "started": "2026-12-17T15:04:41Z",
+   "started": "2026-12-18T12:04:43Z",
    "unexplained": 0,
    "verify": null
   }
